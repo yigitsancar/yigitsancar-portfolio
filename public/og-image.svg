@@ -1,0 +1,16 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#09090B"/>
+  <defs>
+    <radialGradient id="g" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(830 80) rotate(133) scale(650 420)">
+      <stop stop-color="#6366F1" stop-opacity="0.38"/>
+      <stop offset="1" stop-color="#09090B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#g)"/>
+  <path d="M80 110H1120" stroke="white" stroke-opacity="0.08"/>
+  <path d="M80 520H1120" stroke="white" stroke-opacity="0.08"/>
+  <text x="80" y="210" fill="#F8FAFC" font-family="Inter, Arial, sans-serif" font-size="82" font-weight="700">Yiğit Sancar</text>
+  <text x="84" y="280" fill="#D0D6E0" font-family="Inter, Arial, sans-serif" font-size="44" font-weight="500">Software Engineer</text>
+  <text x="84" y="350" fill="#94A3B8" font-family="Inter, Arial, sans-serif" font-size="32">Backend · Cloud / DevOps · AI</text>
+  <text x="84" y="438" fill="#818CF8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="24">production-ready systems • RAG • CI/CD • monitoring</text>
+</svg>
