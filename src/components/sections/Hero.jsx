@@ -12,7 +12,7 @@ export default function Hero({ page }) {
         <h2>{page.site.role}</h2>
         <p className="hero-text">{page.hero.text}</p>
         <div className="hero-actions">
-          <Button href="#projects" disabledTitle={page.defaultDisabledTitle}>{page.hero.projectsCta}</Button>
+          <Button href="#company-rag" disabledTitle={page.defaultDisabledTitle}>{page.hero.projectsCta}</Button>
           <Button href={page.site.links.github} variant="secondary" disabledTitle={page.defaultDisabledTitle}><FaGithub size={16} /> GitHub</Button>
           <Button href={page.site.links.cv} variant="ghost" disabledTitle={page.defaultDisabledTitle}>{page.hero.cvCta}</Button>
         </div>

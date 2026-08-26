@@ -31,7 +31,7 @@ export const content = {
     },
     navigation: [
       { label: "Home", href: "#home" },
-      { label: "Projects", href: "#projects" },
+      { label: "Projects", href: "#company-rag" },
       { label: "Experience", href: "#experience" },
       { label: "Skills", href: "#skills" },
       { label: "Blog", href: "#/blog" },
@@ -462,7 +462,7 @@ export const content = {
     },
     navigation: [
       { label: "Ana Sayfa", href: "#home" },
-      { label: "Projeler", href: "#projects" },
+      { label: "Projeler", href: "#company-rag" },
       { label: "Deneyim", href: "#experience" },
       { label: "Yetenekler", href: "#skills" },
       { label: "Blog", href: "#/blog" },

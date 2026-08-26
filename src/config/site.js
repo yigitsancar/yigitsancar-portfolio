@@ -19,7 +19,7 @@ export const siteConfig = {
 
 export const navigation = [
   { label: "Home", href: "#home" },
-  { label: "Projects", href: "#projects" },
+  { label: "Projects", href: "#company-rag" },
   { label: "Experience", href: "#experience" },
   { label: "Skills", href: "#skills" },
   { label: "About", href: "#about" },
